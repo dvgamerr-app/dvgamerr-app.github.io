@@ -87,3 +87,8 @@ name = "zizmor"
 
 [[plugin]]
 name = "osv-scanner"
+
+# Build and Tests checks this file with the project's Prettier version and plugins.
+[[exclude]]
+plugins = ["prettier"]
+file_patterns = ["README.th.md"]
