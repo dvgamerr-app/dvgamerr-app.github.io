@@ -57,7 +57,7 @@ Static Astro pages, Svelte 5 islands only where they are needed, a WebGL globe t
 
 ## Quick start
 
-You need [Bun](https://bun.sh/) 1.3.14 or newer.
+You need [Bun](https://bun.sh/) 1.3.14 or newer and Node.js 22.14 or newer for Astro and Workbox.
 
 ```shell
 git clone https://github.com/dvgamerr-app/dvgamerr-app.github.io.git

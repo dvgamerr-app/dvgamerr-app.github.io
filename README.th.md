@@ -57,7 +57,7 @@
 
 ## เริ่มต้นใช้งาน
 
-ต้องมี [Bun](https://bun.sh/) 1.3.14 ขึ้นไป
+ต้องมี [Bun](https://bun.sh/) 1.3.14 ขึ้นไป และ Node.js 22.14 ขึ้นไปสำหรับ Astro และ Workbox
 
 ```shell
 git clone https://github.com/dvgamerr-app/dvgamerr-app.github.io.git

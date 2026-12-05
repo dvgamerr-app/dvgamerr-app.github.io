@@ -1,8 +1,7 @@
 import sitemap from '@astrojs/sitemap'
 import svelte from '@astrojs/svelte'
 import tailwindcss from '@tailwindcss/vite'
-import AstroPWA from '@vite-pwa/astro'
-import robotsTxt from 'astro-robots-txt'
+import { AstroPWAIntegration } from '@vite-pwa/astro'
 import { defineConfig, passthroughImageService } from 'astro/config'
 import { loadEnv } from 'vite'
 
@@ -16,7 +15,7 @@ export default defineConfig({
   },
   integrations: [
     svelte(),
-    AstroPWA({
+    AstroPWAIntegration({
       includeAssets: ['favicon.svg', 'icon-128.png', 'icon-144.png'],
       manifest: {
         background_color: '#f8f8f8',
@@ -40,7 +39,6 @@ export default defineConfig({
         theme_color: '#C84B31',
       },
     }),
-    robotsTxt(),
     sitemap({
       // Project Pages share this domain but are built in separate repositories.
       customPages: [
